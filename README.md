@@ -1,6 +1,6 @@
 ## Hi, I'm Abdu 👋
 
-IT and Software Engineer at Qualitas Material Testing Laboratories in the UAE. I'm the only IT person there, so I work on both sides: building software and keeping the infrastructure running.
+IT and Software Engineer based in the UAE. I build software and manage the infrastructure it runs on.
 
 ### What I build
 - **Laboratory Information Management System (LIMS)** for material testing labs: sample tracking, test reports with QR verification, and work toward ISO 17025 compliance
