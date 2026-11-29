@@ -23,8 +23,3 @@ IT and Software Engineer based in the UAE. I build software and manage the infra
 ### Certifications
 - Oracle Cloud Infrastructure 2025 AI Foundations Associate
 - Cisco Networking Academy: Networking Basics, Introduction to Cybersecurity, Cyber Threat Management, Ethical Hacker, Python Essentials 1, Introduction to Data Science, Data Science Essentials with Python
-
-All badges on [Credly](https://www.credly.com/users/abdul-rasak-vazhakkattil).
-
-### Find me
-[LinkedIn](https://www.linkedin.com/in/abdul-rasak-v) | Sharjah, UAE
